@@ -1,41 +1,41 @@
 # Trending, adjusted for astroturf signals
 
-Generated 2026-12-15 01:33 UTC. Query: `created:>=2026-08-17 stars:>=3000`. 30 repos.
+Generated 2026-12-21 15:10 UTC. Query: `created:>=2026-08-23 stars:>=3000`. 30 repos.
 
 **Read this first.** The score bundles public signals (new accounts among recent star actors, accounts created in batches, empty profiles, a flat daily star drip, watcher ratio). It is not evidence that anyone bought anything. A repo can score high because a farm used it as camouflage, because a bootcamp told 300 new accounts to star it, or because it is genuinely popular with newcomers. Every number here is reproducible with `astroturf.py check OWNER/REPO`.
 
 | adj | raw | repo | stars | score | label | new accts | same day | zero repos | drip cv | watchers/1k |
 |---:|---:|---|---:|---:|---|---:|---:|---:|---:|---:|
-| 1 | 3 | [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 79,247 | 21.9 | some signals | 12% | 4% | 43% | 0.70 | 3.2 |
-| 2 | 4 | [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 64,824 | 15.9 | looks organic | 5% | 4% | 36% | 1.41 | 2.7 |
-| 3 | 5 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 63,547 | 18.6 | looks organic | 2% | 1% | 22% | 0.63 | 4.3 |
-| 4 | 7 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | 52,724 | 12.0 | looks organic | 1% | 1% | 27% | 0.81 | 4.6 |
-| 5 | 2 | [storytold/photocraft](https://github.com/storytold/photocraft) | 84,535 | 46.8 | strong signals | 22% | 22% | 44% | 0.84 | 3.9 |
-| 6 | 1 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 98,341 | 55.2 | strong signals | 13% | 9% | 56% | 0.50 | 1.1 |
-| 7 | 9 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 41,646 | 1.1 | looks organic | 3% | 2% | 19% | 0.98 | 6.2 |
-| 8 | 10 | [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 36,353 | 9.7 | looks organic | 0% | 11% | 11% | 0.64 | 3.3 |
-| 9 | 15 | [google-research/harness2](https://github.com/google-research/harness2) | 28,809 | 1.5 | looks organic | 1% | 1% | 13% | 2.13 | 4.5 |
-| 10 | 12 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 31,503 | 11.2 | looks organic | 3% | 1% | 29% | 0.81 | 2.6 |
-| 11 | 8 | [yetone/magpie](https://github.com/yetone/magpie) | 48,731 | 44.8 | strong signals | 13% | 4% | 24% | 0.38 | 1.2 |
-| 12 | 6 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 54,268 | 51.7 | strong signals | 13% | 9% | 60% | 0.61 | 2.2 |
-| 13 | 16 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | 28,056 | 8.3 | looks organic | 3% | 1% | 16% | 4.11 | 2.6 |
-| 14 | 20 | [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | 25,502 | 0.0 | looks organic | 3% | 1% | 15% | 2.23 | 8.0 |
-| 15 | 19 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 26,262 | 6.6 | looks organic | 1% | 1% | 21% | - | 3.1 |
-| 16 | 18 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 27,185 | 11.7 | looks organic | 3% | 1% | 24% | 0.91 | 3.0 |
-| 17 | 24 | [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) | 24,000 | 1.2 | looks organic | 1% | 1% | 23% | 1.71 | 6.8 |
-| 18 | 21 | [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 25,061 | 9.1 | looks organic | 0% | 1% | 12% | 0.60 | 2.3 |
-| 19 | 11 | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | 36,264 | 38.5 | some signals | 11% | 9% | 43% | 0.75 | 2.0 |
-| 20 | 23 | [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 24,497 | 13.8 | looks organic | 4% | 1% | 34% | 0.92 | 3.7 |
-| 21 | 13 | [heydamir/unslop](https://github.com/heydamir/unslop) | 30,239 | 30.3 | some signals | 5% | 3% | 23% | 0.58 | 2.0 |
-| 22 | 17 | [jub0t/Concat](https://github.com/jub0t/Concat) | 27,405 | 26.6 | some signals | 3% | 2% | 37% | 0.55 | 4.5 |
-| 23 | 25 | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | 23,283 | 14.7 | looks organic | 6% | 6% | 38% | 0.69 | 3.6 |
-| 24 | 22 | [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) | 24,831 | 23.4 | some signals | 0% | 9% | 27% | 0.57 | 5.3 |
-| 25 | 30 | [storytold/wordcraft](https://github.com/storytold/wordcraft) | 19,324 | 8.9 | looks organic | 0% | 12% | 25% | 0.87 | 4.4 |
-| 26 | 29 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 19,884 | 12.4 | looks organic | 1% | 1% | 26% | 1.75 | 1.3 |
-| 27 | 26 | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | 21,576 | 22.0 | some signals | 0% | 33% | 0% | 0.92 | 5.9 |
-| 28 | 28 | [storytold/filmcraft](https://github.com/storytold/filmcraft) | 19,922 | 16.3 | looks organic | 0% | 25% | 0% | 0.70 | 4.1 |
-| 29 | 14 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 29,762 | 44.7 | strong signals | 13% | 8% | 41% | 0.27 | 4.6 |
-| 30 | 27 | [openai/math](https://github.com/openai/math) | 20,709 | 28.0 | some signals | 22% | 13% | 36% | 1.58 | 30.6 |
+| 1 | 3 | [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 79,813 | 17.1 | looks organic | 9% | 3% | 37% | 0.70 | 3.2 |
+| 2 | 2 | [storytold/photocraft](https://github.com/storytold/photocraft) | 85,394 | 29.8 | some signals | 6% | 3% | 26% | 0.48 | 3.9 |
+| 3 | 6 | [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 65,786 | 9.7 | looks organic | 2% | 2% | 25% | 1.34 | 2.7 |
+| 4 | 5 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 67,203 | 16.3 | looks organic | 1% | 1% | 17% | 0.66 | 4.4 |
+| 5 | 1 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 100,516 | 45.2 | strong signals | 7% | 4% | 49% | 0.49 | 1.1 |
+| 6 | 7 | [storytold/craft-anything](https://github.com/storytold/craft-anything) | 54,637 | 12.0 | looks organic | 5% | 2% | 33% | 0.89 | 4.6 |
+| 7 | 9 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 48,399 | 8.3 | looks organic | 2% | 2% | 14% | 0.80 | 6.1 |
+| 8 | 4 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 68,465 | 44.6 | strong signals | 10% | 6% | 52% | 0.62 | 2.0 |
+| 9 | 11 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 37,889 | 5.0 | looks organic | 2% | 2% | 21% | - | 3.6 |
+| 10 | 12 | [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 36,455 | 5.7 | looks organic | 2% | 1% | 13% | 0.57 | 3.3 |
+| 11 | 13 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 34,946 | 6.7 | looks organic | 1% | 1% | 16% | - | 3.0 |
+| 12 | 8 | [yetone/magpie](https://github.com/yetone/magpie) | 51,002 | 39.1 | some signals | 3% | 2% | 30% | 0.40 | 1.3 |
+| 13 | 16 | [google-research/harness2](https://github.com/google-research/harness2) | 31,580 | 1.9 | looks organic | 1% | 1% | 17% | 0.70 | 4.4 |
+| 14 | 15 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 32,240 | 8.2 | looks organic | 1% | 1% | 13% | 0.61 | 2.5 |
+| 15 | 20 | [anthropics/rattle](https://github.com/anthropics/rattle) | 28,440 | 0.3 | looks organic | 3% | 3% | 12% | - | 7.4 |
+| 16 | 21 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | 28,187 | 7.9 | looks organic | 3% | 1% | 17% | 1.57 | 2.6 |
+| 17 | 18 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 30,564 | 15.5 | looks organic | 5% | 4% | 29% | 1.36 | 1.6 |
+| 18 | 24 | [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | 25,649 | 0.0 | looks organic | 1% | 1% | 14% | 2.41 | 8.0 |
+| 19 | 27 | [Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock) | 24,478 | 0.0 | looks organic | 1% | 1% | 20% | 1.71 | 6.7 |
+| 20 | 10 | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | 38,215 | 37.1 | some signals | 8% | 3% | 41% | 0.63 | 2.1 |
+| 21 | 14 | [heydamir/unslop](https://github.com/heydamir/unslop) | 32,493 | 28.9 | some signals | 5% | 2% | 21% | 0.60 | 1.9 |
+| 22 | 26 | [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 25,114 | 9.1 | looks organic | 0% | 1% | 10% | 0.65 | 2.3 |
+| 23 | 25 | [Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck) | 25,436 | 10.6 | looks organic | 7% | 3% | 40% | 0.56 | 5.2 |
+| 24 | 28 | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | 24,145 | 5.9 | looks organic | 0% | 2% | 23% | 0.40 | 3.6 |
+| 25 | 23 | [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | 26,287 | 17.3 | looks organic | 6% | 5% | 39% | 0.94 | 3.5 |
+| 26 | 30 | [Koimsurai/Arke](https://github.com/Koimsurai/Arke) | 22,545 | 9.4 | looks organic | 2% | 2% | 23% | 0.99 | 2.7 |
+| 27 | 19 | [jub0t/Concat](https://github.com/jub0t/Concat) | 28,899 | 29.4 | some signals | 6% | 3% | 38% | 0.56 | 4.5 |
+| 28 | 22 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 27,808 | 27.4 | some signals | 13% | 10% | 30% | 0.88 | 3.0 |
+| 29 | 29 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 23,222 | 13.8 | looks organic | 3% | 1% | 34% | 1.80 | 2.5 |
+| 30 | 17 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 31,562 | 38.9 | some signals | 11% | 5% | 37% | 0.28 | 4.7 |
 
 Columns: *new accts* = share of recent star actors under 7 days old; *same day* = largest share created on one day; *zero repos* = share with no public repos; *drip cv* = coefficient of variation of daily stars over the last 60 days (lower is flatter); *watchers/1k* = watchers per 1,000 stars.
 
